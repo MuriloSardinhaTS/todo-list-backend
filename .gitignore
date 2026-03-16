@@ -1,0 +1,31 @@
+﻿## [ OBRIGATÓRIO: Pastas de Compilação ]
+[Bb]in/
+[Oo]bj/
+
+## [ Visual Studio ]
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## [ Visual Studio Code ]
+.vscode/
+
+## [ Publicação e Builds ]
+/publish/
+/nupkg/
+
+## [ Entity Framework e Migrations ]
+# Se você quiser ignorar o banco de dados local que o VS cria:
+*.db
+*.db-shm
+*.db-wal
+
+## [ Configurações de Usuário ]
+# Arquivos que podem ter senhas ou conexões locais
+appsettings.Development.json
+appsettings.Local.json
+
+## [ Outros ]
+.DS_Store
